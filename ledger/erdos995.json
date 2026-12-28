@@ -1,0 +1,282 @@
+{
+ "missions": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "title": "The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)",
+   "kind": "audit",
+   "protocol_version": "0.1.0",
+   "claim_rule_met": false,
+   "label": "Erdős #995",
+   "area": "Analysis: lacunary sequences and metric number theory",
+   "rests_on": "two Lean developments by two different people, each registered with the Palomar registry, one with a written account",
+   "pods": [
+    "DEBRIEF-math-erdos995"
+   ],
+   "began": "2026-12-28",
+   "status": "active",
+   "record_quality": "full_ledger",
+   "record_note": "Opened at tier zero: the claim and its artifacts are pinned, the gaps are drawn, nothing has been run or read by Nervous Machine.",
+   "record_limits": [
+    "Nothing in this record has been checked by Nervous Machine or by anyone independent of the claimants; every item is an open gap."
+   ],
+   "scope_limits": [
+    "Nervous Machine keeps score of the checks; it does not check the mathematics line by line.",
+    "Public record through 2026-12-28."
+   ],
+   "opening": {
+    "spoken": "This record covers the claimed solution of Erdős problem #995: what has been claimed, what it rests on, and what would have to be checked by whom."
+   },
+   "short_version": {
+    "spoken": "Erdős asked whether sums of a mean-zero square-integrable function along a rapidly growing sequence of multiples of a random number always stay below N times the square root of log log N. In December 2026 Sigurd Høystad and, separately, Mira Leung each registered a Lean development claiming the answer is no. DeepMind's formal-conjectures now marks the statement solved; the problem site still lists it as open. No person has put their name to a reading of either. Everything here is open."
+   },
+   "what_happened": {
+    "spoken": "The claim was pinned from the public record: the problem page, the proof-claims thread, and every artifact the claimants made public, by commit or hash. Nothing was run. The gaps that follow are the checks still owed."
+   },
+   "implications": {
+    "rely_on": [],
+    "do_not_rely_on": [
+     {
+      "spoken": "the claimed solution as settled; nothing in it has standing yet",
+      "finding_ids": []
+     }
+    ],
+    "stop": [],
+    "new": []
+   },
+   "certainty_statement": {
+    "spoken": "Nothing is certified or accepted. Every item is open."
+   },
+   "sources": [
+    {
+     "kind": "problem",
+     "ref": "https://www.erdosproblems.com/995"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/saasom/Erdos995 at commit 7754f40734a437cc0e9e5967461ae979c48ad9ef (2026-12-08); licence Apache-2.0 by its citation file; terms not read; 9 Lean files; has a lakefile"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/miraleung/formal-conjectures-proofs at commit 798fdcdd43327c4e27dc3955d86882a850cde1f6 (2026-12-22); licence Apache-2.0 by its README; terms not read; 11 Lean files; no lakefile at the root"
+    },
+    {
+     "kind": "formal statement (third party)",
+     "ref": "github.com/google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/995.lean at 017f9f77ee753c7a00de0171c9f73a19832b4e89"
+    }
+   ]
+  }
+ ],
+ "cycles": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "cycle": 0,
+   "dated": "2026-12-09 to 2026-12-28",
+   "kind": "replay",
+   "preregistered": {
+    "question": "What is on the public record about this claim?",
+    "rule": "no look-ahead; each event dated by its first public posting; artifacts pinned by commit or hash",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "claims": 2,
+     "artifacts": 2
+    }
+   },
+   "spoken": "Høystad's development was registered with the Palomar registry. Leung's development was registered with the Palomar registry. formal-conjectures marked the statement solved, as disproved, linking Høystad's entry. The problem database reads open, with a Lean formalisation recorded. Neither registry entry was reachable from this register; both are known from DEBRIEF's weekly triage and the repositories.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1",
+    "EG2",
+    "EG3"
+   ]
+  }
+ ],
+ "findings": [],
+ "gaps": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG1",
+   "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 1,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+     "kind": "rerun",
+     "external": true,
+     "who_could_act": "anyone with a machine and a few hours"
+    }
+   ],
+   "spoken": "The claimant reports a Lean development that compiles with standard axioms only. Nobody outside the claimant has reported building it.",
+   "ask": {
+    "spoken": "A rerun of the Lean build on an independent machine, written down first."
+   },
+   "expected_signal": "a rerun cycle reporting build exit status, the sorry/admit scan and the axiom list for the main theorem",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG2",
+   "title": "Do the formal statements say what the problem asks?",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 2,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos995.erdos_995 in google-deepmind/formal-conjectures, then a human read of any difference",
+     "kind": "trace",
+     "external": true,
+     "who_could_act": "anyone who can read Lean; the two statements are public"
+    },
+    {
+     "what": "two independent mathematicians read the formal statement against the problem as posed and sign, or refuse",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area, about an hour with a reading guide"
+    }
+   ],
+   "spoken": "A Lean check establishes that the formal statement follows from its hypotheses. Whether that formal statement is the problem Erdős posed is a separate question that a person has to answer. A third-party formalization of the problem statement exists, so part of this can be compared by machine.",
+   "ask": {
+    "spoken": "A reading of the formal statement against the problem as posed, by someone who did not write it."
+   },
+   "expected_signal": "a trace cycle and two signed read cycles, or a refusal naming the difference",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG3",
+   "title": "No independent mathematician has reported reading the proof, and there is no referee report",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 3,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a read cycle by a mathematician in the area who is not an author, signing or refusing each main step",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area"
+    },
+    {
+     "what": "a referee report or journal acceptance, recorded by date",
+     "kind": "measurement",
+     "external": true,
+     "who_could_act": "a journal; the record notes the date when it happens"
+    }
+   ],
+   "spoken": "The claim is listed on the problem's page, which states that appearing there is no guarantee of correctness and that nobody associated with the site has examined it. No independent reading is on the public record.",
+   "ask": {
+    "spoken": "Someone in the field reads it and says, under their name, what holds and what does not."
+   },
+   "expected_signal": "a signed or refused read cycle; a dated referee report",
+   "resolution_by": "none registered"
+  }
+ ],
+ "anomalies": [],
+ "background": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Erdős Problem #995",
+   "spoken": "Let n_1 < n_2 < ... be a lacunary sequence of integers and f a square-integrable function on [0,1] with mean zero. Is the sum over k up to N of f at the fractional part of alpha n_k always o(N sqrt(log log N)) for almost all alpha? The claimed answer is no: there is a lacunary sequence and such an f for which the bound fails on a set of alpha of positive measure.",
+   "source": "https://www.erdosproblems.com/995"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Proof claims on erdosproblems.com",
+   "spoken": "The site lets anyone list a claimed proof. Its own text says that appearing there is no guarantee of correctness and does not mean anyone associated with the site has examined it. A listed claim is where checking starts, not where it ends.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Sigurd Høystad",
+   "spoken": "A Lean development of the negative answer, described by its README as Mathlib-only and aligned with the formal-conjectures statement, with a typeset written account in the repository. The README says the construction adapts a repeated-spike construction it attributes to Ho.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:49Z",
+   "mission_id": "erdos995-2026-12",
+   "pod": "DEBRIEF-math-erdos995",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Mira Leung",
+   "spoken": "A second Lean development of the same negative answer, one project inside a repository of many. By its README it builds a lacunary sequence of powers of two and a mean-zero periodic function for which the normalised sums are unbounded on a set of measure at least one half. The project is the subdirectory erdos-995 of the repository; the count of Lean files is for that subdirectory.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000011"
+  }
+ ],
+ "sessions": []
+}

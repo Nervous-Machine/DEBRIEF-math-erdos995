@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "DEBRIEF-math-erdos995: DEBRIEF record of The claimed negative answer to Erdős Problem #995 (growth of lacunary sums of a square-integrable function)"
+message: "Cite this record by version. Contributors of record are listed as authors; each is credited for the cycles they contributed."
+type: dataset
+version: 0.1.0
+date-released: 2026-12-28
+license: CC-BY-4.0
+repository-code: https://github.com/Nervous-Machine/DEBRIEF-math-erdos995
+authors:
+  - family-names: Bennett
+    given-names: Heidi
+    affiliation: Nervous Machine
+    # opened the record at tier zero (2026-12-28), with Claude Code as the operating agent
